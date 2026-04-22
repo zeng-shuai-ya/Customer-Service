@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.env
+.venv/
+venv/
+env/
+
+# IDE / local agents
+.idea/
+.vscode/
+.claude/
+
+# Runtime data and generated indexes
+rag_db/
+model/
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Office temp files
+~$*.docx

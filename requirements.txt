@@ -1,0 +1,12 @@
+chromadb
+flask
+langchain-core
+langchain-openai
+langgraph
+modelscope
+pandas
+pymysql
+python-dotenv
+pyyaml
+sentence-transformers
+typing-extensions
