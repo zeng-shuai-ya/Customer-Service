@@ -96,9 +96,7 @@ python scripts/p3_dashboard.py --host 127.0.0.1 --port 5055
 - `scripts/generate_product_sql.py`：从 `data/商品数据.csv` 生成商品初始化 SQL
 - `scripts/download_embedding_model.py`：下载 BGE embedding 模型
 
-## GitHub 上传建议
 
-提交前确认以下目录不会被加入 Git：
 
 - `model/`
 - `rag_db/`
